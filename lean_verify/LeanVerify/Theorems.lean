@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hadron_collider_stress_test_reentrancy_blocked
+#print axioms hadron_collider_stress_test_underpaid_rejected
+#print axioms hadron_collider_stress_test_zero_owner_rejected
+#print axioms hadron_collider_stress_test_mint_preserves_cap
+#print axioms hadron_collider_stress_test_mint_conserves_supply_diff
+end LeanVerify
